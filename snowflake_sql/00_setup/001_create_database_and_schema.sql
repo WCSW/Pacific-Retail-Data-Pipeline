@@ -1,0 +1,2 @@
+CREATE DATABASE IF NOT EXISTS pacificretail_db;
+CREATE SCHEMA IF NOT EXISTS Azure_data;
